@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Analysis #{{ analysis_id }} | PhishGuard AI{% endblock %}
+{% block content %}
+<div class="wrap">
+  <header class="page-head">
+    <h1>Analysis #{{ analysis_id }}</h1>
+    <p>A saved result from your history.</p>
+  </header>
+  <section id="result" class="result-wrap" data-id="{{ analysis_id }}" aria-live="polite">
+    <p class="loading">Loading result...</p>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/results.js') }}"></script>
+<script src="{{ url_for('static', filename='js/result-page.js') }}"></script>
+{% endblock %}

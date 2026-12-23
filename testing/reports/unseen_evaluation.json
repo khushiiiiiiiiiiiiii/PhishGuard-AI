@@ -1,0 +1,318 @@
+{
+  "summary": {
+    "model": "Logistic Regression",
+    "samples": 30,
+    "accuracy": 0.867,
+    "precision": 0.923,
+    "recall": 0.8,
+    "f1": 0.857,
+    "confusion_matrix": {
+      "tn": 14,
+      "fp": 1,
+      "fn": 3,
+      "tp": 12
+    }
+  },
+  "rows": [
+    {
+      "expected": 1,
+      "predicted": 0,
+      "correct": false,
+      "risk_score": 48,
+      "ml_probability": 0.3603,
+      "rule_score": 0.748,
+      "note": "billing-update lure with look-alike link",
+      "preview": "Subject: Your Netflix membership is on hold  Hi, we're having some tro"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 71,
+      "ml_probability": 0.6759,
+      "rule_score": 0.783,
+      "note": "bank PAN update with shortened link",
+      "preview": "Dear Customer, Your HDFC Bank NetBanking access will be deactivated to"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 88,
+      "ml_probability": 0.8896,
+      "rule_score": 0.861,
+      "note": "fake Microsoft sign-in alert",
+      "preview": "Hello, We noticed someone tried to sign in to your Microsoft account f"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 89,
+      "ml_probability": 0.9908,
+      "rule_score": 0.664,
+      "note": "free-phone survey scam",
+      "preview": "You've won a free iPhone 15! Complete the short survey and pay just \u20b99"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 50,
+      "ml_probability": 0.5021,
+      "rule_score": 0.48,
+      "note": "boss gift-card fraud, no link",
+      "preview": "Hi Rahul, are you at your desk? I need a favour. Please get 4 Amazon g"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 53,
+      "ml_probability": 0.4916,
+      "rule_score": 0.613,
+      "note": "customs-fee parcel scam",
+      "preview": "Your package #IN483920 is held due to unpaid customs duty of \u20b985. Pay "
+    },
+    {
+      "expected": 1,
+      "predicted": 0,
+      "correct": false,
+      "risk_score": 30,
+      "ml_probability": 0.2811,
+      "rule_score": 0.36,
+      "note": "utility disconnection scam, no link",
+      "preview": "Final notice: Your electricity connection will be disconnected tonight"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 73,
+      "ml_probability": 0.7366,
+      "rule_score": 0.723,
+      "note": "scholarship credential harvest",
+      "preview": "Dear Student, your scholarship of \u20b940,000 is approved. To receive it, "
+    },
+    {
+      "expected": 1,
+      "predicted": 0,
+      "correct": false,
+      "risk_score": 47,
+      "ml_probability": 0.4537,
+      "rule_score": 0.496,
+      "note": "subtle shared-file lure",
+      "preview": "Hi, I've shared 'Q4 Salary Revisions.xlsx' with you. Sign in with your"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 91,
+      "ml_probability": 0.9521,
+      "rule_score": 0.824,
+      "note": "PayPal card verification, digit-swap domain",
+      "preview": "Security Alert: Your PayPal account has limited access. You must confi"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 78,
+      "ml_probability": 0.8803,
+      "rule_score": 0.545,
+      "note": "advance-fee inheritance scam",
+      "preview": "Greetings from Lagos. I am Barrister Okoye, and I have an inheritance "
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 77,
+      "ml_probability": 0.8815,
+      "rule_score": 0.512,
+      "note": "job scam with deposit",
+      "preview": "Work from home and earn \u20b93000 daily. No experience needed. Just pay a "
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 78,
+      "ml_probability": 0.8422,
+      "rule_score": 0.649,
+      "note": "mailbox-full with IP-address link",
+      "preview": "Your Gmail storage is 99% full. Upgrade now or your emails will be del"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 83,
+      "ml_probability": 0.8686,
+      "rule_score": 0.729,
+      "note": "tax refund card harvest",
+      "preview": "Dear Sir/Madam, Your Income Tax refund of \u20b918,540 is ready. Submit you"
+    },
+    {
+      "expected": 1,
+      "predicted": 1,
+      "correct": true,
+      "risk_score": 53,
+      "ml_probability": 0.4245,
+      "rule_score": 0.782,
+      "note": "social-media appeal lure",
+      "preview": "Hi, your Instagram account was reported for copyright violation. Appea"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 11,
+      "ml_probability": 0.1596,
+      "rule_score": 0.0,
+      "note": "lab viva reminder",
+      "preview": "Hi all, quick reminder that the DBMS lab viva is on Thursday at 10 AM "
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 24,
+      "ml_probability": 0.348,
+      "rule_score": 0.0,
+      "note": "genuine OTP message",
+      "preview": "Your OTP for logging in to the student portal is 582931. It is valid f"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 47,
+      "ml_probability": 0.6763,
+      "rule_score": 0.0,
+      "note": "order shipped with official link",
+      "preview": "Thanks for your order! Your Cotton T-Shirt (Size M) has shipped and wi"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 34,
+      "ml_probability": 0.4807,
+      "rule_score": 0.0,
+      "note": "friend lunch plan",
+      "preview": "Hey Priya, are you free for lunch tomorrow? There's a new place near c"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 1,
+      "ml_probability": 0.0146,
+      "rule_score": 0.0,
+      "note": "meeting notes",
+      "preview": "Meeting notes from today: 1) finalize the ER diagram by Friday, 2) Arj"
+    },
+    {
+      "expected": 0,
+      "predicted": 1,
+      "correct": false,
+      "risk_score": 58,
+      "ml_probability": 0.8256,
+      "rule_score": 0.0,
+      "note": "genuine new-login alert",
+      "preview": "We noticed a new login to your GitHub account from a new device. If th"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 33,
+      "ml_probability": 0.3906,
+      "rule_score": 0.18,
+      "note": "urgent room change",
+      "preview": "Urgent: tomorrow's lecture has been shifted to Seminar Hall B because "
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 37,
+      "ml_probability": 0.5231,
+      "rule_score": 0.0,
+      "note": "internship application received",
+      "preview": "Dear applicant, your application for the Summer Internship has been re"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 12,
+      "ml_probability": 0.1709,
+      "rule_score": 0.0,
+      "note": "dev staging notice with GitHub link",
+      "preview": "Hi team, the staging deployment is finished. Please test your features"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 21,
+      "ml_probability": 0.2935,
+      "rule_score": 0.0,
+      "note": "genuine electricity bill notice",
+      "preview": "Your electricity bill for November (\u20b91,240) has been generated and is "
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 16,
+      "ml_probability": 0.2313,
+      "rule_score": 0.0,
+      "note": "course completion certificate",
+      "preview": "Congratulations on completing the Machine Learning course! Your certif"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 19,
+      "ml_probability": 0.2665,
+      "rule_score": 0.0,
+      "note": "newsletter",
+      "preview": "Weekly newsletter: 5 Python tricks you may not know, plus an interview"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 15,
+      "ml_probability": 0.2153,
+      "rule_score": 0.0,
+      "note": "library due-date reminder",
+      "preview": "Reminder: your library book 'Computer Networks' is due on 22 December."
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 24,
+      "ml_probability": 0.3363,
+      "rule_score": 0.0,
+      "note": "family message",
+      "preview": "Hi Dad, I reached the hostel safely. The train was a little late but e"
+    },
+    {
+      "expected": 0,
+      "predicted": 0,
+      "correct": true,
+      "risk_score": 20,
+      "ml_probability": 0.2833,
+      "rule_score": 0.0,
+      "note": "Zoom invite",
+      "preview": "Your Zoom meeting 'Project Review' starts in 30 minutes. Join: https:/"
+    }
+  ]
+}

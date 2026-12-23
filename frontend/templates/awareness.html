@@ -1,0 +1,54 @@
+{# Owner: Member 4 (Cybersecurity Analyst) - awareness content. Layout and styles come from Member 3 (base.html, style.css). #}
+{% extends "base.html" %}
+{% block title %}Stay safe from phishing | PhishGuard AI{% endblock %}
+{% block content %}
+<div class="wrap">
+  <header class="page-head">
+    <h1>Stay safe from phishing</h1>
+    <p>Phishing emails pretend to be a bank, a company or a colleague to steal passwords, money or personal details. Most of them give themselves away.</p>
+  </header>
+
+  <section class="block" aria-labelledby="signs-title">
+    <h2 class="title" id="signs-title">Seven warning signs</h2>
+    <div class="signs">
+      <div class="sign"><h3>Pressure to act now</h3><p>Deadlines and threats stop you from thinking. Real organisations give you time.</p><span class="eg">Your account closes in 24 hours</span></div>
+      <div class="sign"><h3>Requests for secrets</h3><p>Banks and services never ask for your password, OTP, PIN or CVV by email.</p><span class="eg">Reply with your OTP to continue</span></div>
+      <div class="sign"><h3>Look-alike senders and links</h3><p>Check the real address, not just the display name. One swapped letter is enough to fool you.</p><span class="eg">paypa1-secure.com, hdfc-verify.top</span></div>
+      <div class="sign"><h3>Generic greeting</h3><p>Your bank knows your name. A message to "Dear customer" often went to thousands of people.</p><span class="eg">Dear valued member</span></div>
+      <div class="sign"><h3>Unexpected prizes or refunds</h3><p>You cannot win a contest you never entered, and a refund never needs your card number.</p><span class="eg">You have won ₹50,000</span></div>
+      <div class="sign"><h3>Unexpected attachments or shared files</h3><p>A "shared document" link can lead to a fake sign-in page that records your password.</p><span class="eg">Sign in to view the invoice</span></div>
+      <div class="sign"><h3>Odd ways to pay</h3><p>Gift cards, wire transfers and "small fees" to release money are classic scam payments.</p><span class="eg">Buy 5 gift cards and send the codes</span></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="check-title">
+    <h2 class="title" id="check-title">Before you click</h2>
+    <ul class="checks">
+      <li>Is the sender's full address exactly right, not just the name?</li>
+      <li>Were you expecting this message?</li>
+      <li>Does it ask for a secret, a login or money?</li>
+      <li>Does the link's real address (hover over it) match who the email claims to be?</li>
+      <li>If you are unsure, open the official website or app yourself instead of using the link.</li>
+    </ul>
+  </section>
+
+  <section class="block" aria-labelledby="clicked-title">
+    <h2 class="title" id="clicked-title">If you already clicked or replied</h2>
+    <ol class="recover">
+      <li><span>Stop. Close the page and do not enter anything more.</span></li>
+      <li><span>Change the password for that account, and for any other account that uses the same password.</span></li>
+      <li><span>If you shared card or OTP details, call your bank using the number printed on your card.</span></li>
+      <li><span>Turn on two-step verification for your important accounts.</span></li>
+      <li><span>Report the email to your IT team or to the organisation being impersonated.</span></li>
+    </ol>
+  </section>
+
+  <section class="block" aria-labelledby="quiz-title">
+    <h2 class="title" id="quiz-title">Spot the phish</h2>
+    <div id="quiz" class="quiz"></div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/awareness.js') }}"></script>
+{% endblock %}

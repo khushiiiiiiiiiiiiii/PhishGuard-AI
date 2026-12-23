@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}PhishGuard AI{% endblock %}</title>
+  <meta name="description" content="Paste an email and see why it looks suspicious. PhishGuard AI combines a machine-learning model with security rules.">
+  <link rel="icon" href="{{ url_for('static', filename='img/favicon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="{{ url_for('home') }}" aria-label="PhishGuard AI home">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#15202b"/><path d="M16 8v10a4.5 4.5 0 1 1-4.5-4.5" fill="none" stroke="#ffe14d" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="7.5" r="2.2" fill="#ffe14d"/></svg>
+        <span>PhishGuard<span class="ai">AI</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="{{ url_for('home') }}" {% if active == 'home' %}aria-current="page"{% endif %}>Home</a>
+        <a href="{{ url_for('analyze_page') }}" {% if active == 'analyze' %}aria-current="page"{% endif %}>Analyze</a>
+        <a href="{{ url_for('dashboard_page') }}" {% if active == 'dashboard' %}aria-current="page"{% endif %}>Dashboard</a>
+        <a href="{{ url_for('history_page') }}" {% if active == 'history' %}aria-current="page"{% endif %}>History</a>
+        <a href="{{ url_for('awareness_page') }}" {% if active == 'awareness' %}aria-current="page"{% endif %}>Stay safe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>PhishGuard AI, Minor Project-II. Emails you analyze are stored only in this app's local database.</span>
+      <span>A decision aid, not a guarantee. When in doubt, don't click.</span>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/common.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

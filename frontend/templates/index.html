@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}PhishGuard AI: see why an email looks suspicious{% endblock %}
+{% block content %}
+<div class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <h1 id="hero-title">Paste an email. See exactly why it looks suspicious.</h1>
+      <p class="lede">PhishGuard AI reads the wording with a machine-learning model and checks links, requests and pressure tactics with security rules. Then it marks up the email so you can see what triggered the result.</p>
+      <div class="btn-row">
+        <a class="btn" href="{{ url_for('analyze_page') }}">Analyze an email</a>
+        <a class="btn btn-ghost" href="{{ url_for('awareness_page') }}">Learn the warning signs</a>
+      </div>
+    </div>
+
+    <figure class="specimen" aria-label="Example of a marked-up phishing email">
+      <figcaption class="specimen-head">Example: a phishing email, marked up by PhishGuard AI</figcaption>
+      <div class="specimen-body"><mark class="hit">From: "SBI Customer Care" &lt;alert@sbi-secure-verify.xyz&gt;<sup class="ref">1</sup></mark>
+Subject: Account suspended
+
+Dear Customer,
+
+Your account has been <mark class="hit">temporarily suspended<sup class="ref">2</sup></mark>. <mark class="hit">Verify within 24 hours<sup class="ref">3</sup></mark> or it will be <mark class="hit">permanently closed<sup class="ref">2</sup></mark>. Please <mark class="hit">confirm your password and OTP<sup class="ref">4</sup></mark> at <mark class="hit">http://sbi-secure-verify.xyz/login<sup class="ref">5</sup></mark></div>
+      <ol class="specimen-notes">
+        <li>The name says SBI, but the address is a look-alike domain.</li>
+        <li>Threatens to take your account away.</li>
+        <li>Sets a deadline so you act before thinking.</li>
+        <li>Asks for a password and OTP. Banks never do this by email.</li>
+        <li>Imitates a bank on a domain ending scammers favour.</li>
+      </ol>
+    </figure>
+  </section>
+
+  <section class="facts" aria-label="What makes it different">
+    <div>
+      <h3>Two models, compared</h3>
+      <p>Naive Bayes and Logistic Regression are trained and scored on emails they have not seen. The better one is used.</p>
+    </div>
+    <div>
+      <h3>Every flag is explained</h3>
+      <p>Each warning sign says what it is, why it matters and what to do about it. No unexplained verdicts.</p>
+    </div>
+    <div>
+      <h3>Your emails stay here</h3>
+      <p>Analyses are saved in a local database on this machine. Nothing is sent to another service.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="how-title">
+    <h2 class="title" id="how-title">How a check works</h2>
+    <ol class="steps">
+      <li><h3>Paste</h3><p>Copy the email text. Include the From line if you have it, to catch fake senders.</p></li>
+      <li><h3>Analyze</h3><p>The model scores the wording while rules check links, requests for secrets and pressure tactics.</p></li>
+      <li><h3>Read the markup</h3><p>Highlighted phrases show what triggered the result. Hover over one to see the reason.</p></li>
+      <li><h3>Decide</h3><p>You get a risk score from 0 to 100 and plain advice on what to do next.</p></li>
+    </ol>
+  </section>
+</div>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Got a suspicious message? Check it in a few seconds.</h2>
+    <a class="btn" href="{{ url_for('analyze_page') }}">Analyze an email</a>
+  </div>
+</section>
+{% endblock %}

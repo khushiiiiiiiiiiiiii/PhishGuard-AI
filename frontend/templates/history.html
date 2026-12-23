@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}History | PhishGuard AI{% endblock %}
+{% block content %}
+<div class="wrap">
+  <header class="page-head">
+    <h1>History</h1>
+    <p>Every email you have analyzed, newest first. Open one to see the full marked-up result.</p>
+  </header>
+
+  <div class="toolbar">
+    <label class="hint" for="filter">Show
+      <select class="filter" id="filter">
+        <option value="">All emails</option>
+        <option value="phishing">Phishing only</option>
+        <option value="legitimate">Legitimate only</option>
+      </select>
+    </label>
+    <button class="btn btn-danger btn-small" type="button" id="clear-all" hidden>Delete all history</button>
+  </div>
+
+  <div id="history-body" aria-live="polite"><p class="loading">Loading history...</p></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/history.js') }}"></script>
+{% endblock %}

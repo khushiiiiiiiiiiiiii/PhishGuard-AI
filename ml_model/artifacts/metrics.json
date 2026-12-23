@@ -1,0 +1,171 @@
+{
+  "trained_at": "2026-12-23T16:08:19+00:00",
+  "selected_model": "Logistic Regression",
+  "selection_rule": "highest mean F1 in 5-fold cross-validation on the training split",
+  "dataset": {
+    "path": "Phishing_Email.csv",
+    "rows": 17529,
+    "phishing": 6552,
+    "legitimate": 10977,
+    "train_rows": 14023,
+    "test_rows": 3506,
+    "synthetic": false,
+    "note": "Custom dataset supplied by the team."
+  },
+  "models": {
+    "Naive Bayes": {
+      "accuracy": 0.9806,
+      "precision": 0.989,
+      "recall": 0.9588,
+      "f1": 0.9736,
+      "confusion_matrix": {
+        "tn": 2182,
+        "fp": 14,
+        "fn": 54,
+        "tp": 1256
+      },
+      "cv_f1_mean": 0.9731,
+      "cv_f1_std": 0.006
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9855,
+      "precision": 0.9861,
+      "recall": 0.9748,
+      "f1": 0.9804,
+      "confusion_matrix": {
+        "tn": 2178,
+        "fp": 18,
+        "fn": 33,
+        "tp": 1277
+      },
+      "cv_f1_mean": 0.9739,
+      "cv_f1_std": 0.0056
+    }
+  },
+  "top_terms": {
+    "phishing": [
+      {
+        "term": "exclaim",
+        "weight": 9.902
+      },
+      {
+        "term": "your",
+        "weight": 8.799
+      },
+      {
+        "term": "http",
+        "weight": 6.649
+      },
+      {
+        "term": "our",
+        "weight": 6.415
+      },
+      {
+        "term": "you",
+        "weight": 6.033
+      },
+      {
+        "term": "here",
+        "weight": 5.852
+      },
+      {
+        "term": "click",
+        "weight": 5.838
+      },
+      {
+        "term": "click here",
+        "weight": 4.998
+      },
+      {
+        "term": "remove",
+        "weight": 4.826
+      },
+      {
+        "term": "money",
+        "weight": 4.631
+      },
+      {
+        "term": "no",
+        "weight": 4.444
+      },
+      {
+        "term": "free",
+        "weight": 4.258
+      },
+      {
+        "term": "moneytoken",
+        "weight": 4.205
+      },
+      {
+        "term": "software",
+        "weight": 3.959
+      },
+      {
+        "term": "life",
+        "weight": 3.864
+      }
+    ],
+    "legitimate": [
+      {
+        "term": "enron",
+        "weight": -10.668
+      },
+      {
+        "term": "the",
+        "weight": -7.933
+      },
+      {
+        "term": "urltoken",
+        "weight": -7.315
+      },
+      {
+        "term": "thanks",
+        "weight": -7.085
+      },
+      {
+        "term": "wrote",
+        "weight": -6.843
+      },
+      {
+        "term": "on",
+        "weight": -5.689
+      },
+      {
+        "term": "language",
+        "weight": -5.587
+      },
+      {
+        "term": "that",
+        "weight": -5.388
+      },
+      {
+        "term": "vince",
+        "weight": -5.321
+      },
+      {
+        "term": "university",
+        "weight": -4.957
+      },
+      {
+        "term": "linguistics",
+        "weight": -4.718
+      },
+      {
+        "term": "attached",
+        "weight": -4.63
+      },
+      {
+        "term": "enron com",
+        "weight": -4.546
+      },
+      {
+        "term": "url",
+        "weight": -4.404
+      },
+      {
+        "term": "of",
+        "weight": -4.342
+      }
+    ]
+  }
+}

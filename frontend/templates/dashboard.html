@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | PhishGuard AI{% endblock %}
+{% block content %}
+<div class="wrap">
+  <header class="page-head">
+    <h1>Dashboard</h1>
+    <p>What you have analyzed so far, and how the detection model performed when it was trained.</p>
+  </header>
+  <div id="dash"><p class="loading">Loading statistics...</p></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

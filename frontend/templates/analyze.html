@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Analyze an email | PhishGuard AI{% endblock %}
+{% block content %}
+<div class="wrap">
+  <header class="page-head">
+    <h1>Analyze an email</h1>
+    <p>Paste the message below. Add the "From:" line too if you have it, so spoofed senders can be spotted.</p>
+  </header>
+
+  <form id="analyze-form" class="analyze-form" novalidate>
+    <label class="field" for="email-text">Email text</label>
+    <textarea id="email-text" name="text" spellcheck="false" placeholder="Paste the email here..." aria-describedby="email-hint email-count" required></textarea>
+    <p class="hint" id="email-hint">Never paste anything you are not comfortable storing in this app's local history.</p>
+
+    <div class="samples" role="group" aria-label="Sample emails">
+      <span>No email handy? Try a sample:</span>
+      <button type="button" class="chip-btn" data-sample="bank">Bank phishing</button>
+      <button type="button" class="chip-btn" data-sample="prize">Prize scam</button>
+      <button type="button" class="chip-btn" data-sample="class">Class reminder</button>
+      <button type="button" class="chip-btn" data-sample="otp">Genuine OTP message</button>
+    </div>
+
+    <div id="form-error" class="error-box" role="alert" hidden></div>
+
+    <div class="form-foot">
+      <div class="btn-row">
+        <button class="btn" type="submit" id="analyze-btn">Analyze email</button>
+        <button class="btn btn-ghost" type="button" id="clear-btn">Clear</button>
+      </div>
+      <span class="counter" id="email-count" aria-live="polite">0 / 20,000 characters</span>
+    </div>
+  </form>
+
+  <section id="result" class="result-wrap" aria-live="polite" hidden></section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/results.js') }}"></script>
+<script src="{{ url_for('static', filename='js/analyze.js') }}"></script>
+{% endblock %}
